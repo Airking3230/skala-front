@@ -1,0 +1,301 @@
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.8;
+    color: #3a3a3a;
+    background-color: #eae7e0;
+    margin: 0;
+    padding: 30px 20px 60px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 40px 50px;
+    background-color: #f5f3ee;
+    border: 1px solid #ddd8cc;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Gowun Dodum', sans-serif;
+    color: #2f4858;
+    font-size: 32px;
+    padding: 18px 20px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+    border: 1px solid #dcd7cc;
+    border-bottom: 4px solid #7c9885;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #4a6b52;
+    font-size: 21px;
+    padding: 10px 16px;
+    margin-top: 34px;
+    background-color: #ffffff;
+    border-left: 6px solid #7c9885;
+    border-radius: 0 6px 6px 0;
+}
+
+h3 {
+    color: #5a5a5a;
+    font-size: 17px;
+    padding: 6px 0 6px 12px;
+    border-left: 3px solid #c9c2b4;
+}
+
+a {
+    color: #2f6b4f;
+    text-decoration: none;
+    border-bottom: 1px dotted #7c9885;
+}
+
+a:hover {
+    color: #c06b4a;
+    border-bottom: 1px solid #c06b4a;
+}
+
+a:visited {
+    color: #6b5b8a;
+}
+
+p {
+    padding: 0 4px;
+}
+
+ul {
+    list-style: none;
+    background-color: #ffffff;
+    padding: 18px 22px;
+    border: 1px solid #e3ded3;
+    border-radius: 8px;
+}
+
+li {
+    padding: 7px 0;
+    border-bottom: 1px dashed #ece8df;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dcd7cc;
+    margin: 34px 0;
+}
+
+img {
+    border: 6px solid #ffffff;
+    border-radius: 6px;
+    max-width: 100%;
+    height: auto;
+}
+
+strong {
+    color: #c06b4a;
+}
+
+aside {
+    background-color: #eef2ec;
+    padding: 6px 20px 18px;
+    border-radius: 8px;
+}
+
+footer p {
+    color: #999999;
+    font-size: 13px;
+    text-align: center;
+}
+
+.trip-card {
+    background-color: #ffffff;
+    border: 1px solid #ddd8cc;
+    border-left: 5px solid #7c9885;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+}
+
+.trip-card img {
+    max-width: 340px;
+    margin-bottom: 12px;
+    border: none;
+}
+
+.trip-card h3 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4a6b52;
+    padding-bottom: 14px;
+}
+
+thead th {
+    background-color: #7c9885;
+    color: #ffffff;
+    padding: 14px 8px;
+    border: 1px solid #6b8574;
+    font-weight: 700;
+}
+
+.time-col {
+    background-color: #eef2ec;
+    color: #4a6b52;
+    padding: 12px 8px;
+    border: 1px solid #d5cfc2;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+td {
+    padding: 14px 8px;
+    border: 1px solid #e0dbd0;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.6;
+}
+
+.lunch {
+    background-color: #f6f0e4;
+    color: #a67c52;
+    font-weight: 700;
+}
+
+tbody tr:hover td {
+    background-color: #f5f8f4;
+}
+
+form {
+    text-align: left;
+}
+
+fieldset {
+    background-color: #ffffff;
+    border: 1px solid #ddd8cc;
+    border-radius: 8px;
+    padding: 20px 28px 24px;
+    margin-bottom: 24px;
+}
+
+legend {
+    color: #4a6b52;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 6px 14px;
+    background-color: #eef2ec;
+    border: 1px solid #ddd8cc;
+    border-radius: 6px;
+}
+
+form p {
+    margin: 18px 0;
+    padding: 0;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #4a4a4a;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #3a3a3a;
+    background-color: #fbfaf7;
+    border: 1px solid #d5cfc2;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #7c9885;
+    background-color: #ffffff;
+}
+
+textarea {
+    min-height: 130px;
+    line-height: 1.7;
+    resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: middle;
+    accent-color: #7c9885;
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    font-weight: 400;
+    margin-right: 20px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 13px 28px;
+    margin: 0 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #7c9885;
+    color: #ffffff;
+    border: 1px solid #6b8574;
+}
+
+input[type="submit"]:hover {
+    background-color: #6b8574;
+}
+
+input[type="reset"] {
+    background-color: #e8e5dd;
+    color: #666666;
+    border: 1px solid #d5cfc2;
+}
+
+input[type="reset"]:hover {
+    background-color: #dcd8ce;
+}
+
+form > p:last-of-type {
+    text-align: center;
+    margin-top: 28px;
+}
